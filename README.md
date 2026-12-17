@@ -92,5 +92,5 @@ Outside work, I build personal projects: utility tools, system customisation, el
 - **[dns-blocklist](https://github.com/jowinjohnchemban/dns-blocklist)** · Python — DNS blocklists for ads, malware, trackers and analytics. Rebuilt daily, checked against false positives, verifiable. Adblock, RPZ, hosts an…
 
 <p align="center"><sub>
-⚡ Refreshed every 6 hours by <a href="https://github.com/jowinjohnchemban/jowinjohnchemban/actions/workflows/refresh-profile.yml">GitHub Actions</a> · data last changed <!-- stamp -->17 Dec 2026, 6:48 pm IST<!-- /stamp --> · <a href="https://github.com/jowinjohnchemban/jowinjohnchemban/fork">Fork it</a> to make your own
+⚡ Refreshed every 6 hours by <a href="https://github.com/jowinjohnchemban/jowinjohnchemban/actions/workflows/refresh-profile.yml">GitHub Actions</a> · data last changed <!-- stamp -->18 Dec 2026, 3:41 am IST<!-- /stamp --> · <a href="https://github.com/jowinjohnchemban/jowinjohnchemban/fork">Fork it</a> to make your own
 </sub></p>
