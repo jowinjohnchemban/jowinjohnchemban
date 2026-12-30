@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-label="Rhythm. Weekly contributions over the past year, peak 282. By weekday: Mon 360, Tue 136, Wed 263, Thu 211, Fri 239, Sat 570, Sun 534">
-<title>Rhythm. Weekly contributions over the past year, peak 282. By weekday: Mon 360, Tue 136, Wed 263, Thu 211, Fri 239, Sat 570, Sun 534</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-label="Rhythm. Weekly contributions over the past year, peak 282. By weekday: Mon 360, Tue 136, Wed 272, Thu 211, Fri 239, Sat 570, Sun 534">
+<title>Rhythm. Weekly contributions over the past year, peak 282. By weekday: Mon 360, Tue 136, Wed 272, Thu 211, Fri 239, Sat 570, Sun 534</title>
 <style>
 text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #1f2328; }
 .muted { fill: #59636e; }
@@ -32,12 +32,12 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Ne
 <text class="axis muted" x="385.4" y="280" text-anchor="middle">Oct</text>
 <text class="axis muted" x="416.9" y="280" text-anchor="middle">Nov</text>
 <text class="axis muted" x="456.3" y="280" text-anchor="middle">Dec</text>
-<path d="M70,254.3L77.9,247.1L85.8,259.4L93.7,260L101.5,260L109.4,259.1L117.3,260L125.2,259.7L133.1,260L141,259.4L148.8,260L156.7,260L164.6,258.8L172.5,258.5L180.4,260L188.3,260L196.2,256.7L204,260L211.9,260L219.8,260L227.7,258.8L235.6,260L243.5,260L251.3,260L259.2,260L267.1,257L275,259.1L282.9,254.3L290.8,258.8L298.7,250.7L306.5,257.3L314.4,257L322.3,249.2L330.2,260L338.1,260L346,252.5L353.8,260L361.7,247.1L369.6,221.3L377.5,246.5L385.4,220.1L393.3,234.8L401.2,195.8L409,206.9L416.9,249.2L424.8,175.4L432.7,229.4L440.6,180.8L448.5,195.5L456.3,225.8L464.2,230.9L472.1,227L480,251.9L480,260L70,260Z" fill="#0969da" opacity="0.15"/>
-<path class="line" d="M70,254.3L77.9,247.1L85.8,259.4L93.7,260L101.5,260L109.4,259.1L117.3,260L125.2,259.7L133.1,260L141,259.4L148.8,260L156.7,260L164.6,258.8L172.5,258.5L180.4,260L188.3,260L196.2,256.7L204,260L211.9,260L219.8,260L227.7,258.8L235.6,260L243.5,260L251.3,260L259.2,260L267.1,257L275,259.1L282.9,254.3L290.8,258.8L298.7,250.7L306.5,257.3L314.4,257L322.3,249.2L330.2,260L338.1,260L346,252.5L353.8,260L361.7,247.1L369.6,221.3L377.5,246.5L385.4,220.1L393.3,234.8L401.2,195.8L409,206.9L416.9,249.2L424.8,175.4L432.7,229.4L440.6,180.8L448.5,195.5L456.3,225.8L464.2,230.9L472.1,227L480,251.9" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70,254.3L77.9,247.1L85.8,259.4L93.7,260L101.5,260L109.4,259.1L117.3,260L125.2,259.7L133.1,260L141,259.4L148.8,260L156.7,260L164.6,258.8L172.5,258.5L180.4,260L188.3,260L196.2,256.7L204,260L211.9,260L219.8,260L227.7,258.8L235.6,260L243.5,260L251.3,260L259.2,260L267.1,257L275,259.1L282.9,254.3L290.8,258.8L298.7,250.7L306.5,257.3L314.4,257L322.3,249.2L330.2,260L338.1,260L346,252.5L353.8,260L361.7,247.1L369.6,221.3L377.5,246.5L385.4,220.1L393.3,234.8L401.2,195.8L409,206.9L416.9,249.2L424.8,175.4L432.7,229.4L440.6,180.8L448.5,195.5L456.3,225.8L464.2,230.9L472.1,227L480,249.2L480,260L70,260Z" fill="#0969da" opacity="0.15"/>
+<path class="line" d="M70,254.3L77.9,247.1L85.8,259.4L93.7,260L101.5,260L109.4,259.1L117.3,260L125.2,259.7L133.1,260L141,259.4L148.8,260L156.7,260L164.6,258.8L172.5,258.5L180.4,260L188.3,260L196.2,256.7L204,260L211.9,260L219.8,260L227.7,258.8L235.6,260L243.5,260L251.3,260L259.2,260L267.1,257L275,259.1L282.9,254.3L290.8,258.8L298.7,250.7L306.5,257.3L314.4,257L322.3,249.2L330.2,260L338.1,260L346,252.5L353.8,260L361.7,247.1L369.6,221.3L377.5,246.5L385.4,220.1L393.3,234.8L401.2,195.8L409,206.9L416.9,249.2L424.8,175.4L432.7,229.4L440.6,180.8L448.5,195.5L456.3,225.8L464.2,230.9L472.1,227L480,249.2" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="424.8" cy="175.4" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
 <text class="val" x="424.8" y="165.4" text-anchor="middle">282</text>
-<circle cx="480" cy="251.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<text class="val" x="480" y="241.9" text-anchor="middle">27</text>
+<circle cx="480" cy="249.2" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<text class="val" x="480" y="239.2" text-anchor="middle">36</text>
 <circle cx="70" cy="254.3" r="9" fill="transparent"><title>Week of 2025-12-28: 19</title></circle>
 <circle cx="77.9" cy="247.1" r="9" fill="transparent"><title>Week of 2026-01-04: 43</title></circle>
 <circle cx="85.8" cy="259.4" r="9" fill="transparent"><title>Week of 2026-01-11: 2</title></circle>
@@ -90,7 +90,7 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Ne
 <circle cx="456.3" cy="225.8" r="9" fill="transparent"><title>Week of 2026-12-06: 114</title></circle>
 <circle cx="464.2" cy="230.9" r="9" fill="transparent"><title>Week of 2026-12-13: 97</title></circle>
 <circle cx="472.1" cy="227" r="9" fill="transparent"><title>Week of 2026-12-20: 110</title></circle>
-<circle cx="480" cy="251.9" r="9" fill="transparent"><title>Week of 2026-12-27: 27</title></circle>
+<circle cx="480" cy="249.2" r="9" fill="transparent"><title>Week of 2026-12-27: 36</title></circle>
 <line x1="530" y1="66" x2="530" y2="288" stroke="#d0d7de"/>
 <text class="k muted" x="562" y="80">Shape of the week, past year</text>
 <line x1="600" y1="260" x2="940" y2="260" stroke="#d0d7de"/>
@@ -106,14 +106,14 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Ne
 <text class="axis muted" x="826.7" y="280" text-anchor="middle">Fri</text>
 <text class="axis muted" x="883.3" y="280" text-anchor="middle">Sat</text>
 <text class="axis muted" x="940" y="280" text-anchor="middle">Sun</text>
-<path d="M600,206L656.7,239.6L713.3,220.6L770,228.3L826.7,224.2L883.3,174.5L940,179.9L940,260L600,260Z" fill="#0969da" opacity="0.15"/>
-<path class="line" d="M600,206L656.7,239.6L713.3,220.6L770,228.3L826.7,224.2L883.3,174.5L940,179.9" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M600,206L656.7,239.6L713.3,219.2L770,228.3L826.7,224.2L883.3,174.5L940,179.9L940,260L600,260Z" fill="#0969da" opacity="0.15"/>
+<path class="line" d="M600,206L656.7,239.6L713.3,219.2L770,228.3L826.7,224.2L883.3,174.5L940,179.9" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="600" cy="206" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
 <text class="val" x="600" y="196" text-anchor="middle">360</text>
 <circle cx="656.7" cy="239.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
 <text class="val" x="656.7" y="229.6" text-anchor="middle">136</text>
-<circle cx="713.3" cy="220.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<text class="val" x="713.3" y="210.6" text-anchor="middle">263</text>
+<circle cx="713.3" cy="219.2" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<text class="val" x="713.3" y="209.2" text-anchor="middle">272</text>
 <circle cx="770" cy="228.3" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
 <text class="val" x="770" y="218.3" text-anchor="middle">211</text>
 <circle cx="826.7" cy="224.2" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
@@ -124,7 +124,7 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Ne
 <text class="val" x="940" y="169.9" text-anchor="middle">534</text>
 <circle cx="600" cy="206" r="9" fill="transparent"><title>Mon: 360</title></circle>
 <circle cx="656.7" cy="239.6" r="9" fill="transparent"><title>Tue: 136</title></circle>
-<circle cx="713.3" cy="220.6" r="9" fill="transparent"><title>Wed: 263</title></circle>
+<circle cx="713.3" cy="219.2" r="9" fill="transparent"><title>Wed: 272</title></circle>
 <circle cx="770" cy="228.3" r="9" fill="transparent"><title>Thu: 211</title></circle>
 <circle cx="826.7" cy="224.2" r="9" fill="transparent"><title>Fri: 239</title></circle>
 <circle cx="883.3" cy="174.5" r="9" fill="transparent"><title>Sat: 570</title></circle>
